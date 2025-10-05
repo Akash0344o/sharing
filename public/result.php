@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BPF-Vote</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/vote.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" type="image/logo.png" href="images/logo.png">
+    <meta name="theme-color" content="#ff9900">
+    <meta name="title" content="Bengal PES Federation | eFootball Tournaments & Community">
+    <meta name="description" content="Join Bengal PES Federation for the latest eFootball news, rankings, tournaments, and community events. Compete, connect, and celebrate the sport you love.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bengalpesfederation.com/">
+    <meta property="og:title" content="Bengal PES Federation | eFootball Federation of India">
+    <meta property="og:description" content="Join Bengal PES Federation for the latest eFootball news, rankings, tournaments, and community events.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1592179909898-602d394ae6b8?auto=format&fit=crop&w=1200&q=80">
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://bengalpesfederation.com/">
+    <meta property="twitter:title" content="Bengal PES Federation | eFootball Federation of India">
+    <meta property="twitter:description" content="Join Bengal PES Federation for the latest eFootball news, rankings, tournaments, and community events.">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1592179909898-602d394ae6b8?auto=format&fit=crop&w=1200&q=80">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HNCB22M897"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-HNCB22M897');
+    </script>
+</head>
+<body>
+    <header>
+    <div class="top-header">
+        <div class="logo">
+            <img src="images/logo.png" class="logo-image">
+        </div>
+
+        <div class="title">
+            <h1>BENGAL PES FEDERATION</h1>
+        </div>
+
+        <div class="search">
+            <input type="text" placeholder="Search...">
+            <button type="submit">Search</button>
+        </div>
+    </div>
+
+    <div class="navbar">
+        <nav>
+            <ul>
+                <li><a href="index.php"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="subscription.php"><i class="fas fa-user-plus"></i> Register</a></li>
+                <li><a href="teams.php"><i class="fas fa-users"></i> Teams</a></li>
+                <li><a href="ranking.php"><i class="fas fa-trophy"></i> Ranking</a></li>
+                <li><a href="news.php"><i class="fas fa-newspaper"></i> News</a></li>
+                <li><a href="tournaments.php"><i class="fas fa-gamepad"></i> Tournaments</a></li>
+                <li><a href="contact.php"><i class="fas fa-envelope"></i> Contact</a></li>
+                <li><a href="about.php"><i class="fas fa-info-circle"></i> About</a></li>
+            </ul>
+        </nav>
+    </div>
+    <div class="slogan">
+        <h1>Bengal Pes Federation</h1>
+        <p>Welcome to the Bengal Pes Federation</p>
+        <p>The Ultimate Destination for Efootball players</p>
+    </div>
+</header>
+
+<main>
+    <!--
+    <section class="voting-section">
+        <div class="section-header">
+            <img src="images/vote.jpg" alt="Vote Icon" class="section-icon">
+            <h1>BPF PRESIDENTIAL ELECTION</h1>
+        </div>
+        <h2>Vote for Your Favorite Candidate</h2>
+        <div class="teams-container">
+            <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfADvw2AOISSBic04G7eo51glB2rloixE7YWaZMiXZNr1E1bw/viewform?embedded=true" width="640" height="993" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+        </div>
+    </section>
+-->
+
+  <section class="voting-section">
+    <div class="section-header">
+      <img src="images/vote.jpg" alt="Vote Icon" class="section-icon">
+      <h1>BPF PRESIDENTIAL ELECTION</h1>
+      <p class="subtitle">Official Results of the Presidential Election</p>
+    </div>
+
+    <div class="results-container">
+    
+      <div class="winner-card">
+        <img src="images/deep.jpg" alt="Deep" class="candidate-image">
+        <h2 class="winner-title">President: DEEP GHOSH</h2>
+        <p class="vote-score">Voting Points: <span>69.5</span></p>
+      </div>
+
+      <div class="winner-card">
+        <img src="images/bishal.jpg" alt="Bishal" class="candidate-image">
+        <h2 class="winner-title silver">Vice-President: BISHAL SAHA</h2>
+        <p class="vote-score">Voting Points: <span>68.5</span></p>
+      </div>
+
+      <div class="candidates-grid">
+        <div class="candidate">
+          <img src="images/ad.jpg" alt="Akash" class="candidate-image">
+          <h3>AKASH DUTTA</h3>
+          <p class="vote-score">67.5</p>
+        </div>
+        <div class="candidate">
+          <img src="images/adhyan.jpg" alt="Adhyan" class="candidate-image">
+          <h3>ADHYAN SHEE</h3>
+          <p class="vote-score">64.5</p>
+        </div>
+        <div class="candidate">
+          <img src="images/ben10.jpg" alt="Ben-10" class="candidate-image">
+          <h3>BEN-10</h3>
+          <p class="vote-score">52.5</p>
+        </div>
+        <div class="candidate">
+          <img src="images/ron.jpg" alt="Ron" class="candidate-image">
+          <h3>RIDIM PAL</h3>
+          <p class="vote-score">52</p>
+        </div>
+        <div class="candidate">
+          <img src="images/lynx.jpg" alt="lynx" class="candidate-image">
+          <h3>MAYUKH PAL (LYNX)</h3>
+          <p class="vote-score">41.5</p>
+        </div>
+        <div class="candidate">
+          <img src="images/tanmoy.jpg" alt="Tanmoy" class="candidate-image">
+          <h3>TANMOY SAHA</h3>
+          <p class="vote-score">32</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+    <div class="social-media">
+        <a href="https://www.facebook.com/profile.php?id=100088981903490"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://discord.gg/3HgCJGzm"><i class="fab fa-discord"></i></a>
+        <a href="https://www.instagram.com/bengal_pes_federation_official?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="><i class="fab fa-instagram"></i></a>
+        <a href="https://x.com/Bengalpesfed"><i class="fab fa-twitter"></i></a>
+        <a href="https://chat.whatsapp.com/CLOFGx6BEOzEeHEv7LJa5N"><i class="fab fa-whatsapp"></i></a>
+    </div>
+
+    <div class="footer-links">
+        <a href="privacy.php">Privacy Policy</a>
+        <a href="terms.php">Terms of Service</a>
+        <a href="sitemap.php">Sitemap</a>
+    </div>
+
+    <p class="footer-text">© 2023 <span class="brand-name">Bengal PES Federation</span>. All rights reserved.</p>
+    <p class="footer-text">Designed by <a href="https://akash0344o.github.io/nexarion/" class="akash"><span class="designer">Akash</span></a></p>
+</footer>
+     
+    <div id="cookie-banner" class="cookie-banner">
+      <p>This website uses cookies to ensure you get the best experience.</p>
+      <button onclick="acceptCookies()" class="btn-glow">Got it!</button>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <script>
+      window.onload = () => {
+    // Fire tri-color confetti burst
+    const duration = 6 * 1000; // 4 seconds
+    const end = Date.now() + duration;
+
+      (function frame() {
+        // Random confetti bursts
+        confetti({
+          particleCount: 5,
+          angle: 60,
+          spread: 55,
+          origin: { x: 0 },
+          colors: ['#FF9933', '#FFFFFF', '#138808'] // Saffron, White, Green
+        });
+        confetti({
+          particleCount: 5,
+          angle: 120,
+          spread: 55,
+          origin: { x: 1 },
+          colors: ['#FF9933', '#FFFFFF', '#138808']
+        });
+
+        if (Date.now() < end) {
+          requestAnimationFrame(frame);
+        }
+      }());
+    };
+
+      //others
+         const currentPage = location.pathname.split('/').pop();
+        document.querySelector(`a[href="${currentPage}"]`).classList.add('active');
+
+      function acceptCookies() {
+        document.getElementById('cookie-banner').style.display = 'none';
+        localStorage.setItem('cookieAccepted', 'true');
+      }
+      // Add reject option
+        function rejectCookies() {
+            localStorage.setItem('cookieRejected', 'true');
+            document.getElementById('cookie-banner').style.display = 'none';
+        }
+      window.onload = () => {
+        if (!localStorage.getItem('cookieAccepted')) {
+          document.getElementById('cookie-banner').style.display = 'flex';
+        }
+      };
+    </script>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/js/all.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

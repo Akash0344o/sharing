@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BPF-About</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/about.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" type="image/logo" href="images/logo.png">
+    <meta name="theme-color" content="#ff9900">
+    <meta name="title" content="Bengal PES Federation | eFootball Tournaments & Community">
+    <meta name="description" content="Join Bengal PES Federation for the latest eFootball news, rankings, tournaments, and community events. Compete, connect, and celebrate the sport you love.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bengalpesfederation.com/">
+    <meta property="og:title" content="Bengal PES Federation | eFootball Federation of India">
+    <meta property="og:description" content="Join Bengal PES Federation for the latest eFootball news, rankings, tournaments, and community events.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1592179909898-602d394ae6b8?auto=format&fit=crop&w=1200&q=80">
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://bengalpesfederation.com/">
+    <meta property="twitter:title" content="Bengal PES Federation | eFootball Federation of India">
+    <meta property="twitter:description" content="Join Bengal PES Federation for the latest eFootball news, rankings, tournaments, and community events.">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1592179909898-602d394ae6b8?auto=format&fit=crop&w=1200&q=80">    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HNCB22M897"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-HNCB22M897');
+    </script>
+</head>
+<body>
+    <header>
+    <div class="top-header">
+        <div class="logo">
+            <img src="images/logo.png" class="logo-image">
+        </div>
+
+        <div class="title">
+            <h1>BENGAL PES FEDERATION</h1>
+        </div>
+
+        <div class="search">
+            <input type="text" placeholder="Search...">
+            <button type="submit">Search</button>
+        </div>
+    </div>
+
+    <div class="navbar">
+        <nav>
+            <ul>
+                <li><a href="index.php"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="subscription.php"><i class="fas fa-user-plus"></i> Register</a></li>
+                <li><a href="teams.php"><i class="fas fa-users"></i> Teams</a></li>
+                <li><a href="ranking.php"><i class="fas fa-trophy"></i> Ranking</a></li>
+                <li><a href="news.php"><i class="fas fa-newspaper"></i> News</a></li>
+                <li><a href="tournaments.php"><i class="fas fa-gamepad"></i> Tournaments</a></li>
+                <li><a href="contact.php"><i class="fas fa-envelope"></i> Contact</a></li>
+                <li><a href="about.php"><i class="fas fa-info-circle"></i> About</a></li>
+            </ul>
+        </nav>
+    </div>
+    <div class="slogan">
+        <h1>Bengal Pes Federation</h1>
+        <p>Welcome to the Bengal Pes Federation</p>
+        <p>The Ultimate Destination for Efootball players</p>
+    </div>
+</header>
+
+<main>
+  <section class="about-container">
+    <h2>About Us</h2>
+    <p>
+      Bengal PES Federation is the ultimate destination for passionate eFootball players. We bring together players from all over India to compete, improve, and celebrate the world of PES (Pro Evolution Soccer).
+    </p>
+    <p>
+      Our mission is to build a strong and competitive eFootball community in India through tournaments, rankings, and team development. Whether you're a casual gamer or a serious competitor, BPF is your home.
+    </p>
+  </section>
+
+    <section class="about-team">
+        <div class="about-container">
+            <h2>Our Team</h2>
+            <p>
+            Our team consists of dedicated individuals who are passionate about eFootball and committed to promoting the sport in India. From organizing tournaments to managing rankings, we work tirelessly to ensure a vibrant and engaging community.
+            </p>
+        </div>
+    </section>
+    <div class="about-container">
+        <h2>Meet Our Admins</h2>
+    </div>
+    <section class="admin-info">
+            <div class="about-deep">
+                <h4><a href="https://www.instagram.com/iamwellandgood_10?igsh=MXJ2ODVleHJiemFwYQ==">DEEP GHOSH</a></h4>
+                <h6><i class="fas fa-user-tie"></i> PRESIDENT, BPF</h6>
+                <img src="images/deep.jpg" alt="Deep's image" class="about-img">
+                <p>
+                    Hello! I'm <strong>Deep Ghosh</strong>, a PES gamer and the Current President of the <strong>Bengal Pes Federation</strong>.
+                    I Joined this Federation to unite PES lovers in Bengal, building a space to compete, connect, and grow with quality of tournaments.
+                </p>
+            </div>
+
+            <div class="about-bishal">
+                <h4><a href="https://www.instagram.com/iamwellandgood_10?igsh=MXJ2ODVleHJiemFwYQ==">BISHAL SAHA</a></h4>
+                <h6><i class="fas fa-user-tie"></i> VICE-PRESIDENT, BPF</h6>
+                <img src="images/bishal.jpg" alt="Bishal's image" class="about-img">
+                <p>
+                    Hello! I'm <strong>Bishal Saha</strong>, a PES gamer and the Current Vice-President of the <strong>Bengal Pes Federation</strong>.
+                    I Joined this Federation to unite PES lovers in Bengal, building a space to compete, connect, and grow with quality of tournaments.
+                </p>
+            </div>
+            
+            <div class="about-batman">
+                <h4><a href="https://www.instagram.com/akash.sarkar10?igsh=bGk3YjU1NmZiNXM2">AKASH SARKAR (BATMAN)</a></h4>
+                <h6><i class="fas fa-crown"></i> CORE ADMIN, BPF</h6>
+                <img src="images/batman.jpeg" alt="Batman's image" class="about-img">
+                <p>
+                    আমরা প্রতেকে মোটামুটি যারা পেস খেলি তারা ফুটবল ভালোবাসি!! তাই পেস গেমটা যখন প্লে স্টোর এ এল তখন থেকেই আমাদের মনে কৌতূহল জাগল!! যেহেতু ফুটবল প্রিয় বাঙালি তাই আর কী!! তো সেখান থেকে তৈরী হল পেস গ্ৰুপ, নিজেদের মধ্যে ফ্রেন্ডলি খেলা!! যেহেতু আমরা ফুটবল ভালোবাসি তাই আমাদের দেশের ফুটবল কাঠামোর মত আমরাও বানালাম ভারচুয়াল গেমিং ক্লাবস্ নিজেদের নিজেদের!! তারপর টুর্নামেন্ট!! এমন করে করেই এগিয়ে যাওয়া!! তো এই টুর্নামেন্ট গুলোতে যাতে কোনো বিঘ্ন না ঘটে যাতে সুষ্ঠুভাবে চলে!! সব ক্লাব নিজেদের মধ্যে ভ্রাতৃত্ববোধ বজায় রাখে, সেইজন্যই বানানো আমাদের বেঙ্গল পেস ফেডারেশন। যাতে টুর্নামেন্ট খেলতে কোনো অসুবিধা না হয় প্লেয়ারদের!! যাতে আরো আকর্ষণীয় করা যায় আর কী!! 
+                    <br>এই গেমের পাগলামো শুধু এইখানে সীমাবদ্ধ নেই, ছড়িয়ে পড়েছে মালয়েশিয়া, ইন্দোনেশিয়া, ভিয়েতনাম, বাংলাদেশ ও আরও অন্যান্য দেশে, তো সেখানো ফুটবল প্রিয় বাঙালি পিছিয়ে থাকবে কেন বলো তো? আমরাও দেখিয়ে দেবো তাদের যে আমরাও কম নই!! বেঙ্গল পেস কমিউনিটি কী সেটা সারা বিশ্বের সামনে তুলে ধরবো!! তবে হ্যাঁ ওই যে কোনো কাজই একলা সম্ভব না, আসো আমরা সবাই একসাথে মিলে এগিয়ে যাই!! হিংসে করে হবে তা কী শুনি? দিনশেষে আমরা সাধারণ মানুষে তাই একটি গেমের জন্য নিজেদের মধ্যে শত্রুতা করে কোনো লাভ আছে কী? 
+                    <br>যাইহোক আপনাদের সবার সমর্থনে আমার ঠিক এগোবো, নিশ্চয়ই এগোবো ✊
+                </p>
+            </div>
+
+            <div class="about-akash">
+                <h4><a href="https://www.instagram.com/akash_sarkar1807?igsh=ZzZtb3hscjd2MHdx">AKASH SARKAR (SHINCHAN)</a></h4>
+                <h6><i class="fas fa-crown"></i> CORE ADMIN, BPF</h6>
+                <img src="images/akash.jpg" alt="Buddha's image" class="about-img">
+                <p>
+                    Hello! I'm <strong>Akash Sarkar (Shinchan)</strong>, a passionate PES gamer and the founder & Main Admin of the <strong>Bengal Pes Federation</strong>.
+                    I created this federation for the Efootball players Bengal, Because When BPF Created there was a shortage of a federation as small clubs can't get ay chances and also there was a lack of quality in our bengal efootbal community. So Batman & I discussed about
+                    it and plan to create this federation with Rajat & Arnab. Then we show the revolution in bengal efootball community. We just completed our two seasons with quality and also we are planning to make it more better in future.
+                    Now we are not only representing bengal but also we are representing India in efootball community. We are the only federation in India which is registered in IFOC and have connection with other International Federations. We have the Indian National efootball Team & more.
+                    Join us in this journey to make efootball more better in India. #believe_in_bpf.
+                </p>
+            </div>
+
+            <div class="about-pratyush">
+                <h4><a href="https://www.instagram.com/pratyush.bakshi?igsh=MW02OHZkMDVpd2hldw==">PRATYUSH</a></h4>
+                <h6><i class="fas fa-crown"></i> CORE ADMIN, BPF</h6>
+                <img src="images/pratyush.jpeg" alt="pratyush's image" class="about-img">
+                <p>
+                    My love for efootball (formerly known as PES) goes long back in time in 2012-'13 when I used to play the game in Computer. Like many others I started to play the game in mobile from 2019-20 and is hooked and passionate about it since then. Since childhood I showed keen interest in sports which reflected in my gaming interests as well. I played the game in just a personal interest and curiosity, playing friendlies with my school friend once in a while. Now in due course of time, I learnt about crews, learnt about auction tournaments and gradually became a part of the large Efootball community that India (and also in the global spectrum) has developed! I am stunned and astonished by the hardwork and dedication of all the fellow crewmates and captains show towards their teams. I warmly welcome and congratulate all the teams who have agreed to come together to develop a strong, unionised fraternity in the name of "Bengal Pes Federation" which would develop and increase the bondings we possess among each other and I, as a fellow member of the working committee and admin panel of the federation promise myself and all the fellow members to be honest, impartial, sporting and unconditional towards the growth development of the Federation to watch it flourish and provide a strong database and message towards the Esports community of India. That happens to be my utmost incentive and of course towards our ultimate love; football.
+                </p>
+            </div>
+
+            <div class="about-pritam">
+                <h4><a href="https://www.instagram.com/pritam_pattanayak_?igsh=MWxlMjBycnp2ZnQwdQ==">PRITAM PATTANAYAK</a></h4>
+                <h6><i class="fas fa-crown"></i> CORE ADMIN, BPF</h6>
+                <img src="images/pritam.png" alt="pritam's image" class="about-img">
+                <p>
+                    <b>KONAMI</b> has  renamed its popular football franchise->pro evolution Soccer (<b>PES</b>) to <b>eFootbal.</b>  Events are the part of the game, but to make the game more exciting, we the  gamers play tournaments organized by several communities, crew, etc.
+                    To make the gamers aware of these tournaments organized  within the nation ,we the hardcore gamers framed a federation i.e <strong>BENGAL PES FEDERATION</strong> . In a nutshell this federation is a sum of several eFootbal communities, groups, crews.
+                    If anyone doubts what will be the future of this federation,as there are several federation and council who are doing the same. As an admin my reply will be to have faith and <b>BELIEVE IN BPF</b>. we have several  departments maintained by different admins who are well experienced and are master's to manage this departments. We dream to merge every single crew,group, community within this federation and looking forward to build the biggest federation of this nation.
+                </p>
+            </div>
+            <div class="about-jana">
+                <h4><a href="https://www.instagram.com/iamwellandgood_10?igsh=MXJ2ODVleHJiemFwYQ==">BUDDHADEV JANA</a></h4>
+                <h6><i class="fas fa-crown"></i> CORE ADMIN, BPF</h6>
+                <img src="images/jana.jpeg" alt="Buddha's image" class="about-img">
+                <p>
+                    Hello! I'm <strong>BUDDHADEV JANA</strong>, a PES gamer and a Admin of the <strong>Bengal Pes Federation</strong>.
+                    I Joined this Federation to unite PES lovers in Bengal, building a space to compete, connect, and grow with quality of tournaments.
+                </p>
+            </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="social-media">
+        <a href="https://www.facebook.com/profile.php?id=100088981903490"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://discord.gg/3HgCJGzm"><i class="fab fa-discord"></i></a>
+        <a href="https://www.instagram.com/bengal_pes_federation_official?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="><i class="fab fa-instagram"></i></a>
+        <a href="https://x.com/Bengalpesfed"><i class="fab fa-twitter"></i></a>
+        <a href="https://chat.whatsapp.com/CLOFGx6BEOzEeHEv7LJa5N"><i class="fab fa-whatsapp"></i></a>
+    </div>
+
+    <div class="footer-links">
+        <a href="privacy.php">Privacy Policy</a>
+        <a href="terms.php">Terms of Service</a>
+        <a href="sitemap.php">Sitemap</a>
+    </div>
+
+    <p class="footer-text">© 2023 <span class="brand-name">Bengal PES Federation</span>. All rights reserved.</p>
+    <p class="footer-text">Designed by <a href="https://akash0344o.github.io/nexarion/" class="akash"><span class="designer">Akash</span></a></p>
+</footer>
+     <div class="ad-space">
+            AD SPACE AVAILABLE
+        </div>
+    <div id="cookie-banner" class="cookie-banner">
+      <p>This website uses cookies to ensure you get the best experience.</p>
+      <button onclick="acceptCookies()" class="btn-glow">Got it!</button>
+    </div>
+
+    <script>
+         const currentPage = location.pathname.split('/').pop();
+        document.querySelector(`a[href="${currentPage}"]`).classList.add('active');
+
+      function acceptCookies() {
+        document.getElementById('cookie-banner').style.display = 'none';
+        localStorage.setItem('cookieAccepted', 'true');
+      }
+      // Add reject option
+        function rejectCookies() {
+            localStorage.setItem('cookieRejected', 'true');
+            document.getElementById('cookie-banner').style.display = 'none';
+        }
+      window.onload = () => {
+        if (!localStorage.getItem('cookieAccepted')) {
+          document.getElementById('cookie-banner').style.display = 'flex';
+        }
+      };
+    </script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/js/all.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
